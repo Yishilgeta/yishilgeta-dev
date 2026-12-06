@@ -1,4 +1,3 @@
-
 <h1 align="center">👋 Hey, I'm Yishilgeta Shanbel</h1>
 
 <h3 align="center">
