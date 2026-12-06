@@ -1,119 +1,136 @@
-# yishilgeta-dev
 
-<div align="center">
+<h1 align="center">👋 Hey, I'm Yishilgeta Shanbel</h1>
 
-# YISHILGETA SHANBEL
+<h3 align="center">
+  Computer Science Student | Aspiring Software Engineer | Web Developer
+</h3>
 
-### Computer Science Student | Aspiring Software Engineer
+<p align="center">
+  <a href="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile!;Computer+Science+Student+at+Jimma+University;Aspiring+Software+Engineer;Passionate+about+Web+Development;Learning+%7C+Building+%7C+Growing">
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile!;Computer+Science+Student+at+Jimma+University;Aspiring+Software+Engineer;Passionate+about+Web+Development;Learning+%7C+Building+%7C+Growing" alt="Typing SVG" />
+  </a>
+</p>
 
-**Web Developer | Problem Solver | Technology Enthusiast**
-
-[![Profile Views](https://komarev.com/ghpvc/?username=Yishilgeta&label=Profile%20Views&color=0e75b6&style=for-the-badge)](https://github.com/Yishilgeta)
-[![Location](https://img.shields.io/badge/Location-Jimma%2C%20Ethiopia-green?style=for-the-badge)](https://github.com/Yishilgeta)
-[![Focus](https://img.shields.io/badge/Focus-Software%20Development-blue?style=for-the-badge)](https://github.com/Yishilgeta)
-
-</div>
-
----
-
-## 👋 About Me
-
-> "Building solutions through code, learning continuously, and turning ideas into reality."
-
-- 🎓 Third-Year Computer Science Student at **Jimma University, Jimma Institute of Technology (JIT), Ethiopia.**
-- 💻 Focused on learning software development and building practical applications.
-- 🧠 Interested in Software Development, Web Development, Problem Solving, and Cybersecurity.
-- 🌱 Currently learning JavaScript, C++, and modern web development.
-- 🎯 My goal is to become a skilled Software Engineer and build innovative technology solutions that solve real-world problems.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Yishilgeta&style=for-the-badge&color=38BDF8&label=PROFILE+VIEWS" alt="Profile Views" />
+</p>
 
 ---
 
-## 🛠️ Skills and Technologies
+## 🚀 About Me
 
-### Programming Languages & Web Technologies
+I'm a **Third-Year Computer Science student at Jimma University, Jimma Institute of Technology (JIT), Ethiopia**, with a strong interest in software development and building technology solutions.
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+I enjoy learning programming concepts, solving problems, developing web applications, and turning ideas into practical projects.
 
-### Tools and Development Environment
+- 🎓 Computer Science Student at **Jimma University (JIT)**
+- 💻 Aspiring Software Engineer and Web Developer
+- 🌐 Interested in Frontend and Software Development
+- 🧠 Passionate about Problem Solving and Technology
+- 🔐 Interested in Cybersecurity
+- 🌱 Currently improving my JavaScript, C++, and web development skills
+- 🤝 Interested in collaborative projects and continuous learning
+- 🎯 Working towards becoming a skilled Software Engineer
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+> "Great things are built one line of code at a time."
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+### 💻 Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,cpp,java,python" alt="Programming Languages" />
+</p>
+
+### 🌐 Web Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js" alt="Web Development Technologies" />
+</p>
+
+### ⚙️ Development Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Development Tools" />
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🔹 Tip Calculator
+### 1. 🧮 Tip Calculator
 
-[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/Yishilgeta/tip-calculator)
+A simple and interactive web application that calculates tips and helps users split bills.
 
-A web application that calculates tips and helps users divide bills. Developed as a practical project to strengthen frontend development skills.
+**Technologies:** HTML5, CSS3, JavaScript
 
-**Technologies:** HTML5, CSS3, JavaScript.
-
----
-
-### 🔹 Age Calculator
-
-A simple and interactive web application that calculates a person's age based on their date of birth.
-
-**Technologies:** HTML5, CSS3, JavaScript.
+<p>
+  <a href="https://github.com/Yishilgeta/tip-calculator">
+    <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" />
+  </a>
+</p>
 
 ---
 
-### 🔹 FreshExamNotes
+### 2. 🎂 Age Calculator
 
-An educational platform concept designed to help university students access course lecture notes and previous examination papers. The goal is to make academic resources easier to find and access.
+A web application that calculates a person's age based on their date of birth.
 
-**Technologies:** Web Development.
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Yishilgeta&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" />
-
-<img height="180" src="https://streak-stats.demolab.com?user=Yishilgeta&theme=tokyonight&hide_border=true" />
-
-</div>
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yishilgeta&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
+**Technologies:** HTML5, CSS3, JavaScript
 
 ---
 
+### 3. 📚 FreshExamNotes
 
-## 🌐 Connect With Me
+An educational platform concept designed to help university students access course lecture notes and previous examination papers.
 
-<div align="center">
+The goal is to make academic resources easier to find and support students in their exam preparation.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yishilgeta)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yishilgeta-shanbel/)
-
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yishilgeta62@gmail.com)
-
-</div>
+**Focus:** Educational Technology | Web Development
 
 ---
 
-<div align="center">
+## 📊 GitHub Statistics
 
-### Thanks for visiting my profile! 👋
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Yishilgeta&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yishilgeta&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
 
-⭐ If you find my work useful, consider starring a repository.
+<p align="center">
+  <img width="75%" src="https://streak-stats.demolab.com?user=Yishilgeta&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
-**Keep Learning. Keep Building. Keep Growing. 🚀**
+---
 
-</div>
+## 🌐 Let's Connect
+
+<p align="center">
+  <a href="mailto:yishilgeta62@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+
+  <a href="https://www.linkedin.com/in/yishilgeta-shanbel/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+
+  <a href="https://github.com/Yishilgeta">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
+
+---
+
+<h3 align="center">
+  💻 Learning. Building. Improving. Repeating.
+</h3>
+
+<p align="center">
+  <i>Thanks for visiting my GitHub profile! ⭐</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:38BDF8&height=100&section=footer" width="100%" alt="Footer" />
+</p>
