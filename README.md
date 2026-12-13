@@ -87,7 +87,7 @@ A web application that calculates a person's age based on their date of birth.
 
 ---
 
-### 2. 🐧 Linux Basics
+### 3. 🐧 Linux Basics
 
 A hands-on Linux command-line project demonstrating fundamental Linux administration skills through practical exercises using Termux and Alpine Linux (proot-distro).
 
