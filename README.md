@@ -87,6 +87,27 @@ A web application that calculates a person's age based on their date of birth.
 
 ---
 
+### 2. 🐧 Linux Basics
+
+A hands-on Linux command-line project demonstrating fundamental Linux administration skills through practical exercises using Termux and Alpine Linux (proot-distro).
+
+**Topics Covered:**
+- 📁 File and directory management
+- 🔐 Linux file permissions and `chmod`
+- 👤 User and group management
+- 📝 Creating, copying, renaming, and deleting files
+- 💻 Working with Linux terminal commands
+
+**Environment:** Termux | Alpine Linux | Linux CLI
+
+<p>
+  <a href="https://github.com/Yishilgeta/linux-basics">
+    <img src="https://img.shields.io/badge/View%20Project-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Linux Basics Project" />
+  </a>
+</p>
+
+---
+
 ### 3. 📚 FreshExamNotes
 
 An educational platform concept designed to help university students access course lecture notes and previous examination papers.
