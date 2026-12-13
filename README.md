@@ -79,6 +79,12 @@ A web application that calculates a person's age based on their date of birth.
 
 **Technologies:** HTML5, CSS3, JavaScript
 
+<p>
+  <a href="https://github.com/Yishilgeta/age-calculator">
+    <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" />
+  </a>
+</p>
+
 ---
 
 ### 3. 📚 FreshExamNotes
